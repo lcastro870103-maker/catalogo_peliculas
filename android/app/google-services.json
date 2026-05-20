@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "52490884806",
+    "project_id": "catalogo-peliculas-2dcad",
+    "storage_bucket": "catalogo-peliculas-2dcad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52490884806:android:b59565c1838fc6dad0a9c7",
+        "android_client_info": {
+          "package_name": "com.example.catalogo_peliculas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCo5Qr9O6eHP3jhw7JA1AC1Lt5uPx9bBP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
